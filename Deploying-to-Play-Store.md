@@ -21,12 +21,3 @@ A push to ```deploy-beta``` triggers a workflow on bitrise.io that runs all code
 You can publish any number of updates with the same ```Version Name``` to the beta section of the Play Store. But after you promote to production, you need to change the ```Version Name```, according to the rules described above, when releasing a new beta version.
 
 For more explanation on version names see the *"Major versus Minor App Updates"* section in this article: [How Often Should You Update Your App?](https://savvyapps.com/blog/how-often-should-you-update-your-app)
-
-
-When Bitrise has compiled the code, open up the build that ran the ```deploy``` workflow and find the ```Apps & Artifacts``` section.
-There you'll find a file called ```mapping.txt```.
-Download that file and upload it onto the Google Play Developer Console. To do that:
-
-1. Open the Band Up app on the Google Play Developer Console.
-2. Click on ```Crashes & ANRs``` and then ```Deobfuscation Files```.
-3. Upload the file to the version that corresponds to the build number of the Bitrise build number.
